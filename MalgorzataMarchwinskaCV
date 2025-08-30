@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moje CV</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #aaa;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      border-bottom: 2px solid #111;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 1.6em;
+    }
+    .job, .edu {
+      margin-bottom: 20px;
+    }
+    .job h3, .edu h3 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+    .job span, .edu span {
+      color: #666;
+      font-size: 0.9em;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    a {
+      color: #007acc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Małgorzata Marchwińska</h1>
+  <p> rolnik | ogrodik | operator maszyn </p>
+</header>
+
+<div class="container">
+  <section>
+    <h2>O mnie</h2>
+    <p>Zmotywowana i elastyczna, łatwo przyswajająca nowe umiejętności, nastawiona na efektywość i wysoką jakość pracy z umiejętnością współpracy w zespole</p>
+  </section>
+
+  <section>
+    <h2>Doświadczenie</h2>
+    <div class="job">
+      <h3>- firma Imperial tabaco</h3>
+       <p>obsługa maszyn wyrabiających wyroby nikotynowe</p>
+        <h3>- firma łasuch</h3>
+          <p>przygotowywanie ciasta drożdżowego oraz ziemniaczanego zgodnie z recepturami oraz normami jakości</p>
+             <p>obsługa procesów kulinarnych: wyrabianie , formowanie, obróbka ciasta</p>
+         <h3>-firma kama</h3>
+            <p>montaż i konfekcjonowaie przewodów elektrycznych zgodnie z dokumentacją techniczną</p>
+              <p>kontrola jakości zamontowanych przewodów</p>
+    </div>
+    <div class="job">
+      <h3>Praktykant - szkoła rolnicza im Staisława Sztasica</h3>
+      <span>1995-1998</span>
+      <p>Pomoc w sadzeniu roślin zajmowanie się zwierzętami oraz prace fizyczne.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Edukacja</h2>
+    <div class="edu">
+      <h3> zawodowa szkoła rolnicza</h3>
+      <span>1995 - 1998</span>
+      <p>Kierunek: Ogrodnik/Rolnik.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kontakt</h2>
+    <p>Email: <a href="mailto:wodniczka_77@o2.pl">wodniczka_77@o2.pl</a></p>
+    <p>Telefon: +48 794 783 914</p>
+  </section>
+</div>
+
+<footer>
+  <p>&copy; 2025 Małgorzata Marchwińska</p>
+</footer>
+
+</body>
+</html>
